@@ -1,0 +1,32 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diego Martinez — Pagine web semplici per la tua attività</title>
+<style>body{margin:0;font-family:system-ui,Arial,sans-serif;background:#081322;color:#f4f7fb;line-height:1.55}main{max-width:760px;margin:auto;padding:24px 18px 48px}h1{font-size:2rem;line-height:1.15}h2{color:#ffd166;margin-top:34px}.card{background:#10233c;border:1px solid #1e9bb8;border-radius:18px;padding:20px;margin:18px 0}.price{font-size:2.2rem;font-weight:800;color:#ffd166}li{margin:8px 0}label{display:block;margin:14px 0 6px;font-weight:700}input,select,textarea{width:100%;box-sizing:border-box;padding:14px;border-radius:12px;border:1px solid #7fb3c8;font-size:1rem}button,a.btn{display:block;width:100%;box-sizing:border-box;text-align:center;background:#25d366;color:#062b16;font-weight:800;font-size:1.1rem;padding:16px;border:0;border-radius:14px;margin:18px 0;text-decoration:none;cursor:pointer}.note{font-size:.95rem;color:#c9d6e3}</style></head>
+<body><main>
+<p>👋 Ciao, sono <strong>Diego Martinez</strong></p>
+<h1>Pagine web semplici, chiare e fatte su misura per la tua attività</h1>
+<p>Creo pagine vere, già online, curate nei dettagli: presentazione chiara, pulsanti grandi e moduli semplici che preparano richieste ordinate da inviare su WhatsApp.</p>
+<p>Per negozi, agenzie, palestre e piccole imprese che vogliono presentarsi bene e ricevere richieste senza complicazioni.</p>
+
+<section class="card"><h2>Pacchetto base</h2><div class="price">300 €</div>
+<ul><li>Presentazione dell’attività e dei servizi</li><li>Pulsante WhatsApp diretto</li><li>Modulo richieste / preventivi ordinato</li><li>Icona sulla Home del telefono, come una piccola app</li><li>Manuale semplice per i clienti</li><li>2 giri di correzioni</li><li>Messa online</li></ul>
+<p><strong>Consegna:</strong> 5–7 giorni da quando ricevo testi e foto.</p>
+<p><strong>Pagamento:</strong> 150 € all’inizio e 150 € alla consegna, tutto concordato prima con chiarezza.</p>
+<p class="note">Non include pagamenti online, e-commerce o dominio a pagamento: se vuoi un dominio, resta a nome tuo e lo paghi tu, così la pagina è davvero tua.</p></section>
+
+<section class="card"><h2>Fatta su misura per te</h2>
+<p>Ogni pagina viene fatta su misura: sarai tu a dirmi cosa vuoi mettere in evidenza, proporre o sponsorizzare, così avrai una panoramica completa per il tuo lavoro.</p>
+<p>Dopo la consegna, se vuoi modifiche: piccola modifica singola <strong>30 €</strong>, oppure assistenza <strong>20 € al mese</strong> con piccole modifiche incluse. Scegli tu.</p></section>
+
+<section class="card"><h2>Come lavoriamo, senza complicazioni</h2>
+<ul><li><strong>1.</strong> Mi scrivi cosa vuoi mettere in evidenza e mi mandi testi e foto.</li><li><strong>2.</strong> Preparo la pagina e te la mostro: la correggiamo insieme, un passo alla volta.</li><li><strong>3.</strong> Quando ti piace, la mettiamo online e ricevi il manuale semplice per usarla.</li></ul></section>
+
+<section class="card"><h2>Richiedi informazioni</h2>
+<label>Il tuo nome</label><input id="nome" autocomplete="name">
+<label>Nome dell’attività</label><input id="attivita">
+<label>Tipo di attività</label><select id="tipo"><option>Negozio</option><option>Agenzia</option><option>Palestra</option><option>Piccola impresa</option><option>Altro</option></select>
+<label>Cosa vuoi mettere in evidenza?</label><textarea id="note" rows="4" placeholder="Servizi, orari, offerte, foto…"></textarea>
+<button onclick="invia()">💬 Invia la richiesta a Diego su WhatsApp</button>
+<button style="background:#ffd166;color:#3a2a00" onclick="inviaFoto()">📷 Invia anche le foto della tua attività</button>
+<p class="note">Toccare un pulsante apre WhatsApp con il messaggio già scritto: lo leggi e lo invii tu, niente parte da solo. Con il pulsante foto, nella chat tocca la graffetta o il + e allega le foto del negozio o dell’attività: così Diego vede subito cosa vuoi mettere in evidenza. Lavoro da casa, con messaggi scritti, un passo alla volta e tutto concordato prima con chiarezza.</p></section>
+</main><script>
+function invia(){const t=`Ciao Diego, sono ${nome.value||''}.\nAttività: ${attivita.value||''} (${tipo.value})\nVorrei informazioni per una pagina web.\nDa mettere in evidenza: ${note.value||''}`;location.href='https://wa.me/393514358403?text='+encodeURIComponent(t)}
