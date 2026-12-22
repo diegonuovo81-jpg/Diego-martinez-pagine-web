@@ -30,3 +30,5 @@
 <p class="note">Toccare un pulsante apre WhatsApp con il messaggio già scritto: lo leggi e lo invii tu, niente parte da solo. Con il pulsante foto, nella chat tocca la graffetta o il + e allega le foto del negozio o dell’attività: così Diego vede subito cosa vuoi mettere in evidenza. Lavoro da casa, con messaggi scritti, un passo alla volta e tutto concordato prima con chiarezza.</p></section>
 </main><script>
 function invia(){const t=`Ciao Diego, sono ${nome.value||''}.\nAttività: ${attivita.value||''} (${tipo.value})\nVorrei informazioni per una pagina web.\nDa mettere in evidenza: ${note.value||''}`;location.href='https://wa.me/393514358403?text='+encodeURIComponent(t)}
+function inviaFoto(){const t=`Ciao Diego, sono ${nome.value||''}.\nAttività: ${attivita.value||''} (${tipo.value})\nTi mando le foto della mia attività per la pagina web.\nDa mettere in evidenza: ${note.value||''}`;location.href='https://wa.me/393514358403?text='+encodeURIComponent(t)}
+</script></body></html>
